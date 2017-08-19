@@ -3,7 +3,7 @@
 Here, you will be able to view the documentation for this project, sample programs, features and the current status of this project.
 
 ### Contents
-* Features and Usage
+* [Features and Usage](https://github.com/ArjArav98/DynaVar/wiki#features-and-usage)
 * Sample Programs
 * Documentation
 
@@ -54,4 +54,77 @@ int main(){
 ```
 In C++, we can read values from the user and store them in variables using the ```cin``` statement. The same can be done with ```var``` objects. 
 
+```
+#include<iostream>
+using namespace std;
+
+int main(){
+	
+	var numString;
+
+	cout<<"Enter a value --> ";
+	cin>>numString;
+
+	cout<<"The value entered is --> "<<numString;
+
+	numString.destroy();
+	return 0;
+}
+```
+
+##### Operations
+The ```var`` object supports operations of an arithmetic and logical nature performed on it. The various operators supported by DynaVar are listed below. 
+
+* \+  (Addition)
+* \-  (Subtraction)
+* \*  (Multiplication)
+* /  (Division Quotient)
+* % (Division Remainder)
+* ++ (Unary Increment)
+* -- (Unary Decrement)
+* += (Addition Shorthand)
+* -= (Subtraction Shorthand)
+* *= (Multiplication Shorthand)
+* /= (Division Quotient Shorthand)
+* %= (Division Remainder Shorthand)
+* = (Assignment Operator)
+
+* == (Equality operator)
+* != (Not Equal)
+* \> (Greater Than)
+* \>= (Greater Than/Equal To)
+* < (Lesser Than)
+* <= (Lesser Than/Equal To)
+
+* \+ (String concatenate)
+
+Here are a few sample programs to demonstrate this.
+
+```
+#include<iostream>
+using namespace std;
+
+int main(){
+
+	var varNum=23;
+
+	varNum++; //It is now 24
+	varNum=23.5;
+	varNum--; //It is now 22.5
+
+	varNum="hello";
+	varNum+=" world!"; //It is now 'hello world!'
+
+	varNum*=10; //This is an ERROR! Cannot multiply these types.
+
+	varNum=23/10; //It is 2
+
+	varNum=23.0/10; //It is 2.3
+
+	varNum=23%2; //It is 1
+
+        varNum.destroy();
+	return 0;
+}
+```
 
